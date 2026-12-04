@@ -1,5 +1,4 @@
 {
     "url": "https://learn.unionepro.ru/Instructors/Trainings/0f1ed5c2-fdd9-4427-4ada-08dede5e4144/ProgressLightweight?work=20,30&back=%2FInstructors%2FTrainings%2F0f1ed5c2-fdd9-4427-4ada-08dede5e4144%3Fback%3D%252FInstructors%252FSets%252F3e93115a-ea8b-4509-3953-08dee0bf420b%253Fback%253D%25252FInstructors%25252FSets%25252F0845171f-2919-49b1-a78a-08dee0bd0c1f%25253Fback%25253D%2525252FInstructors",
-    "cont_path": "//*[@id=\"students\"]/tbody",
-    "ind_name":  "<a"
+    "cont_path": "//*[@id=\"students\"]/tbody"
 }

@@ -5,8 +5,8 @@ from urllib.parse import urljoin
 
 
 url = ''
-cont_path = '//*[@id="students"]/tbody'
-path_path = ''
+cont_path = ''
+
 ind_name = ''
 urls = []
 
@@ -81,7 +81,6 @@ with open("settings.json", "r", encoding="utf-8") as f:
     f = json.load(f)
     url = f["url"]
     cont_path = f["cont_path"]
-    ind_name = f["ind_name"]
 
 """
 
