@@ -20,7 +20,7 @@ def main():
     locale='ru-RU', storage_state="auth_state.json")
         context.add_init_script("""Object.defineProperty(navigator, 'webdriver', {get: () => undefined});""")
         page = context.new_page()
-        page.goto(url, wait_until="domcontentloaded")
+        page.goto(url, wait_until="domcontentloaded", timeout=1800000)
         num = int(input())
         html1 = page.content()
         html1 = html.fromstring(html1)
